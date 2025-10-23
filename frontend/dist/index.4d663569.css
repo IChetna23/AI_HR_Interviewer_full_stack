@@ -1,0 +1,50 @@
+body {
+  color: #0f172a;
+  background: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background: #fff;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 20px;
+  box-shadow: 0 6px 18px #02061714;
+}
+
+.controls {
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  display: flex;
+}
+
+.controls input, .controls select {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.question-card {
+  background: #f1f5f9;
+  border-radius: 8px;
+  margin-top: 12px;
+  padding: 12px;
+}
+
+footer {
+  opacity: .7;
+  margin-top: 16px;
+}
+
+/*# sourceMappingURL=index.4d663569.css.map */
